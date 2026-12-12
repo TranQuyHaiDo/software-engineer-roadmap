@@ -1,2 +1,2 @@
-# software-engineer-roadmap
+# CS roadmap for me.
 The website using python to design a roadmap was created with AI as an assistant.
