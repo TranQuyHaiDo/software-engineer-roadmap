@@ -17,14 +17,9 @@ st.set_page_config(
 # HEADER
 # ==========================================
 
-st.title("Software Engineer Roadmap for Đỗ Trần Quý Hải")
+st.title("Computer Science Roadmap for Đỗ Trần Quý Hải")
 
-st.subheader("2027–2028 | AI-Assisted Software Engineering")
-
-st.caption(
-    "19-month journey towards becoming a professional Software Engineer."
-)
-
+st.subheader("2027–2028 | Computer Science in the AI Era")
 st.divider()
 
 # ==========================================
@@ -35,43 +30,43 @@ roadmap = [
     (
         "Month 1–3",
         "Programming Fundamentals",
-        "Python, Logic, OOP, Error Handling",
+        "Python, OOP, Logic, Error Handling, Git & GitHub",
         3
     ),
     (
         "Month 4–6",
         "Data Structures & Algorithms",
-        "DSA, Big O, LeetCode",
+        "Arrays, Hash Maps, Trees, Graphs, Recursion, Big O, LeetCode",
         3
     ),
     (
-        "Month 7–10",
-        "Full-Stack Development",
-        "Frontend, Backend, SQL, REST API",
-        4
+        "Month 7–9",
+        "Mathematics for Computer Science",
+        "Discrete Mathematics, Linear Algebra, Calculus, Probability & Statistics",
+        3
     ),
     (
-        "Month 11–12",
-        "AI-Assisted Development",
-        "AI Coding, Debugging, Testing, Code Review",
-        2
+        "Month 10–12",
+        "Computer Systems & Theory",
+        "Computer Architecture, Operating Systems, Linux, Networking, Theory of Computation",
+        3
     ),
     (
         "Month 13–14",
-        "Cloud & DevOps",
-        "Linux, Docker, AWS, CI/CD",
+        "Database & Software Development",
+        "SQL, Backend, Frontend, REST API, Testing, System Design",
         2
     ),
     (
         "Month 15–17",
-        "System Design & Software Architecture",
-        "Security, Scalability, Design Patterns",
+        "Artificial Intelligence & Machine Learning",
+        "NumPy, Pandas, Machine Learning, Neural Networks, LLMs, AI-Assisted Coding",
         3
     ),
     (
         "Month 18–19",
-        "Career & Interview Preparation",
-        "Portfolio, GitHub, LeetCode, Mock Interview",
+        "Projects & Career Preparation",
+        "Portfolio, GitHub, Cloud Deployment, LeetCode, Mock Interview",
         2
     )
 ]
