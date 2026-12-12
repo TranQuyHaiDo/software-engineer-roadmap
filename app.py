@@ -8,7 +8,7 @@ import html
 # ==========================================
 
 st.set_page_config(
-    page_title="Software Engineer Roadmap",
+    page_title="CS Roadmap",
     page_icon="💻",
     layout="wide"
 )
